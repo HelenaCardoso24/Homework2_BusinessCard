@@ -1,15 +1,15 @@
 <resources>
     <string name="app_name">O Meu Cartão de Trabalho</string>
-    <string name="my_name">Helena Antunes Cardoso</string>
-    <string name="my_title">Engenheiro de Redes</string>
-    <string name="my_email">helena.antunes-cardoso@stud.vilniustech.lt</string>
-    <string name="my_phone">+370 63834039</string>
+
+    <string name="my_title">Engenheira de Redes</string>
+
+
     <string name="show_more">Mostrar CV e portefólio</string>
     <string name="hide_more">Ocultar CV e portefólio</string>
     <string name="contact_me">Contacte-me</string>
     <string name="change_photo">Tirar nova fotografia</string>
     <string name="language">English</string>
-    <string name="cv">CV</string>
+
     <string name="portfolio">Portefólio</string>
     <string name="add_entry">Adicionar entrada</string>
     <string name="title">Título</string>
@@ -27,8 +27,8 @@
     <string name="mail_subject">Pergunta da aplicação de cartão de trabalho</string>
     <string name="no_mail_app">Nenhuma aplicação de email encontrada</string>
     <string name="fill_all">Preencha todos os campos</string>
-    <string name="seed_cv1_t">Licenciatura em Informática</string>
-    <string name="seed_cv1_d">Universidade Exemplo, 2020–2024</string>
+    <string name="seed_cv1_t">Licenciatura em Engenharia de Redes e Sistemas de Computadores</string>
+    <string name="seed_cv1_d">Universidade Politécnica de Viana do Castelo, 2022-2026</string>
     <string name="seed_cv2_t">Programador Android Júnior</string>
     <string name="seed_cv2_d">Empresa Exemplo, 2024–presente</string>
     <string name="seed_p1_t">Aplicação de Meteorologia</string>

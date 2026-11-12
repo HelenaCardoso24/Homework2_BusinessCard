@@ -1,15 +1,15 @@
 <resources>
     <string name="app_name">My Business Card</string>
-    <string name="my_name">Helena Antunes Cardoso</string>
-    <string name="my_title">Android Developer</string>
-    <string name="my_email">helena.antunes-cardoso@stud</string>
-    <string name="my_phone">+370 600 00000</string>
+    <string name="my_name" translatable="false">Helena Antunes Cardoso</string>
+    <string name="my_title">Network Engenieer</string>
+    <string name="my_email" translatable="false">helena.antunes-cardoso@stud.vilniustech.lt</string>
+    <string name="my_phone" translatable="false">+370 63834039</string>
     <string name="show_more">Show CV &amp; portfolio</string>
     <string name="hide_more">Hide CV &amp; portfolio</string>
     <string name="contact_me">Contact me</string>
     <string name="change_photo">Take new photo</string>
     <string name="language">Português</string>
-    <string name="cv">CV</string>
+    <string name="cv" translatable="false">CV</string>
     <string name="portfolio">Portfolio</string>
     <string name="add_entry">Add entry</string>
     <string name="title">Title</string>
@@ -28,7 +28,7 @@
     <string name="no_mail_app">No email app found</string>
     <string name="fill_all">Please fill in all fields</string>
     <string name="seed_cv1_t">BSc Networks Engerieering and Computer Systems</string>
-    <string name="seed_cv1_d">University Politecnic of Viana do Castelo, 2020–2026</string>
+    <string name="seed_cv1_d">University Politecnic of Viana do Castelo, 2022–2026</string>
     <string name="seed_cv2_t">Junior Android Developer</string>
     <string name="seed_cv2_d">Example Company, 2024–present</string>
     <string name="seed_p1_t">Weather App</string>
