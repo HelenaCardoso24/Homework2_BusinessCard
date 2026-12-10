@@ -8,7 +8,7 @@
         android:localeConfig="@xml/locales_config"
         android:theme="@style/Theme.App"
         android:supportsRtl="true">
-        <activity android:name=".MainActivity" android:exported="true"
+        <activity android:name="lt.vilniustech.gsk.mkdfu_23.business_card.MainActivity" android:exported="true"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

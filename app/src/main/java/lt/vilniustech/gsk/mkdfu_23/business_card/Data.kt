@@ -1,9 +1,10 @@
-package com.example.businesscard
+package lt.vilniustech.gsk.mkdfu_23.business_card
 
 import android.content.Context
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import lt.vilniustech.gsk.mkdfu_23.business_card.R
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import org.json.JSONArray

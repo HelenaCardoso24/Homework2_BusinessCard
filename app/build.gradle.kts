@@ -4,10 +4,10 @@ plugins {
 }
 
 android {
-    namespace = "com.example.businesscard"
+    namespace = "lt.vilniustech.gsk.mkdfu_23.business_card"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.example.businesscard"
+        applicationId = "lt.vilniustech.gsk.mkdfu_23.business_card"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

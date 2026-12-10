@@ -1,4 +1,4 @@
-package com.example.businesscard
+package lt.vilniustech.gsk.mkdfu_23.business_card
 
 import android.content.ActivityNotFoundException
 import android.content.Intent
@@ -35,6 +35,7 @@ import coil.compose.AsyncImage
 import coil.compose.SubcomposeAsyncImage
 import coil.request.CachePolicy
 import coil.request.ImageRequest
+import lt.vilniustech.gsk.mkdfu_23.business_card.R
 import kotlinx.coroutines.launch
 import java.io.File
 import java.util.Locale
@@ -84,16 +85,20 @@ fun Home(repo: Repo, openContact: () -> Unit) {
                 val uri = FileProvider.getUriForFile(ctx, "${ctx.packageName}.fileprovider", tmp)
                 try { camera.launch(uri) } catch (_: ActivityNotFoundException) {
                     Toast.makeText(ctx, "No camera app", Toast.LENGTH_SHORT).show() }
-            }) { Icon(Icons.Default.PhotoCamera, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.change_photo)) }
+            }) { Icon(Icons.Default.PhotoCamera, null); Spacer(Modifier.width(8.dp)); Text(stringResource(
+                R.string.change_photo)) }
             Text(stringResource(R.string.my_name), style = MaterialTheme.typography.headlineMedium)
             Text(stringResource(R.string.my_title), style = MaterialTheme.typography.titleMedium)
             Spacer(Modifier.height(8.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) { Icon(Icons.Default.Email, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.my_email)) }
-            Row(verticalAlignment = Alignment.CenterVertically) { Icon(Icons.Default.Phone, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.my_phone)) }
+            Row(verticalAlignment = Alignment.CenterVertically) { Icon(Icons.Default.Email, null); Spacer(Modifier.width(8.dp)); Text(stringResource(
+                R.string.my_email)) }
+            Row(verticalAlignment = Alignment.CenterVertically) { Icon(Icons.Default.Phone, null); Spacer(Modifier.width(8.dp)); Text(stringResource(
+                R.string.my_phone)) }
             Spacer(Modifier.height(12.dp))
             Button(onClick = { showMore = !showMore }) { Text(stringResource(if (showMore) R.string.hide_more else R.string.show_more)) }
             OutlinedButton(onClick = openContact) { Text(stringResource(R.string.contact_me)) }
-            TextButton(onClick = ::toggleLanguage) { Icon(Icons.Default.Language, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.language)) }
+            TextButton(onClick = ::toggleLanguage) { Icon(Icons.Default.Language, null); Spacer(Modifier.width(8.dp)); Text(stringResource(
+                R.string.language)) }
         }
     }
     val details = @Composable {
@@ -135,7 +140,8 @@ fun Details(entries: List<Entry>, onAdd: (Entry) -> Unit, onDelete: (Long) -> Un
                 }
             }
         }
-        Button({ dialog = true }, Modifier.padding(vertical = 8.dp)) { Icon(Icons.Default.Add, null); Text(stringResource(R.string.add_entry)) }
+        Button({ dialog = true }, Modifier.padding(vertical = 8.dp)) { Icon(Icons.Default.Add, null); Text(stringResource(
+            R.string.add_entry)) }
     }
     if (dialog) {
         var t by remember { mutableStateOf("") }; var d by remember { mutableStateOf("") }; var u by remember { mutableStateOf("") }
@@ -146,12 +152,21 @@ fun Details(entries: List<Entry>, onAdd: (Entry) -> Unit, onDelete: (Long) -> Un
                 Column {
                     OutlinedTextField(t, { t = it }, label = { Text(stringResource(R.string.title)) }, singleLine = true)
                     OutlinedTextField(d, { d = it }, label = { Text(stringResource(R.string.description)) })
-                    if (kind == Kind.PORTFOLIO) OutlinedTextField(u, { u = it }, label = { Text(stringResource(R.string.image_url)) }, singleLine = true)
+                    if (kind == Kind.PORTFOLIO) OutlinedTextField(u, { u = it }, label = { Text(stringResource(
+                        R.string.image_url)) }, singleLine = true)
                 }
             },
             confirmButton = {
                 TextButton({
-                    if (t.isNotBlank()) { onAdd(Entry(System.currentTimeMillis(), kind, t.trim(), d.trim(), u.trim())); dialog = false }
+                    if (t.isNotBlank()) { onAdd(
+                        Entry(
+                            System.currentTimeMillis(),
+                            kind,
+                            t.trim(),
+                            d.trim(),
+                            u.trim()
+                        )
+                    ); dialog = false }
                 }) { Text(stringResource(R.string.save)) }
             },
             dismissButton = { TextButton({ dialog = false }) { Text(stringResource(R.string.cancel)) } })
@@ -170,7 +185,8 @@ fun NetImage(url: String, modifier: Modifier) {
         error = {
             Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                 Image(painterResource(R.drawable.ph_error), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
-                FilledTonalButton({ retry++ }) { Icon(Icons.Default.Refresh, null); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.retry)) }
+                FilledTonalButton({ retry++ }) { Icon(Icons.Default.Refresh, null); Spacer(Modifier.width(6.dp)); Text(stringResource(
+                    R.string.retry)) }
             }
         })
 }
@@ -189,9 +205,12 @@ fun ContactForm(onBack: () -> Unit) {
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         Text(stringResource(R.string.contact_me), style = MaterialTheme.typography.headlineMedium)
-        OutlinedTextField(name, { name = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.your_name)) }, singleLine = true)
-        OutlinedTextField(email, { email = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.your_email)) }, singleLine = true)
-        OutlinedTextField(question, { question = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.your_question)) }, minLines = 3)
+        OutlinedTextField(name, { name = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(
+            R.string.your_name)) }, singleLine = true)
+        OutlinedTextField(email, { email = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(
+            R.string.your_email)) }, singleLine = true)
+        OutlinedTextField(question, { question = it }, Modifier.fillMaxWidth(), label = { Text(stringResource(
+            R.string.your_question)) }, minLines = 3)
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             OutlinedButton(onBack) { Text(stringResource(R.string.back)) }
             Button({
@@ -205,7 +224,8 @@ fun ContactForm(onBack: () -> Unit) {
                 }
                 try { ctx.startActivity(intent) } catch (_: ActivityNotFoundException) {
                     Toast.makeText(ctx, R.string.no_mail_app, Toast.LENGTH_SHORT).show() }
-            }) { Icon(Icons.AutoMirrored.Filled.Send, null); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.send)) }
+            }) { Icon(Icons.AutoMirrored.Filled.Send, null); Spacer(Modifier.width(6.dp)); Text(stringResource(
+                R.string.send)) }
         }
     }
 }
